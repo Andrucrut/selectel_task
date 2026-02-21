@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlalchemy>=2.0
+asyncpg
+alembic
+pydantic
+pydantic-settings
+httpx
+apscheduler
+#Удалил несуществующие версия fastApi=999.0.0, так как это неверная версия пакета
